@@ -1,0 +1,136 @@
+Record ID,Deal Name,Associated Company,Deal owner,Deal Stage,Amount,Currency,Close Date,Next step,Next Activity Date,Last Activity Date,Number of Associated Contacts,Forecast category
+90210000,Alder Energy new business,Alder Energy,Aoife,Discovery,"6,700.00",EUR,05/11/2026,Security questions,12/10/2026,28/09/2026,3,Pipeline
+90210037,Orchard Energy new business,Orchard Energy,Marek,Proposal,"69,200.00",EUR,19/12/2026,Reference call,09/10/2026,27/09/2026,2,Pipeline
+90210074,Harbour Energy new business,Harbour Energy,Marek,Proposal,"5,400.00",EUR,21/10/2026,Reference call,08/10/2026,29/09/2026,2,Best case
+90210111,Juniper Print new business,Juniper Print,Aoife,Evaluation,"48,300.00",EUR,22/12/2026,Security questions,07/10/2026,25/09/2026,3,Best case
+90210148,Moor Foods new business,Moor Foods,Priya,Contract sent,"9,900.00",EUR,06/12/2026,Demo with operations,14/10/2026,27/09/2026,2,Best case
+90210185,Kestrel Energy new business,Kestrel Energy,Aoife,Discovery,"10,200.00",EUR,25/10/2026,Demo with operations,11/10/2026,30/09/2026,4,Best case
+90210222,Grove Freight new business,Grove Freight,Priya,Contract sent,"45,600.00",USD,12/12/2026,Reference call,08/10/2026,28/09/2026,2,Best case
+90210259,Orchard Studios new business,Orchard Studios,Marek,Discovery,"25,500.00",GBP,28/10/2026,Pricing call,14/10/2026,02/10/2026,2,Best case
+90210296,Cedar Foods new business,Cedar Foods,Priya,Evaluation,"55,000.00",EUR,05/11/2026,Security questions,14/10/2026,29/09/2026,3,Best case
+90210333,Inlet Supply new business,Inlet Supply,Marek,Evaluation,"66,900.00",EUR,08/12/2026,Send draft agreement,10/10/2026,30/09/2026,3,Best case
+90210370,Cedar Legal new business,Cedar Legal,Aoife,Contract sent,"37,900.00",EUR,19/10/2026,Demo with operations,11/10/2026,23/09/2026,3,Pipeline
+90210407,Harbour Supply new business,Harbour Supply,Marek,Evaluation,"87,000.00",EUR,05/12/2026,Pricing call,15/10/2026,06/08/2026,4,Best case
+90210444,Juniper Energy new business,Juniper Energy,Aoife,Proposal,"64,200.00",EUR,19/10/2026,Security questions,12/10/2026,02/10/2026,2,Pipeline
+90210481,Ember Studios new business,Ember Studios,Aoife,Discovery,"80,700.00",EUR,17/11/2026,Send draft agreement,09/10/2026,24/09/2026,2,Pipeline
+90210518,Ember Logistics new business,Ember Logistics,Priya,Proposal,"9,900.00",EUR,08/11/2026,Send draft agreement,14/10/2026,02/10/2026,3,Pipeline
+90210555,Dune Clinics new business,Dune Clinics,Priya,Discovery,"20,300.00",GBP,09/09/2026,Security questions,12/10/2026,28/09/2026,3,Commit
+90210592,Kestrel Studios new business,Kestrel Studios,Priya,Evaluation,"10,900.00",GBP,05/12/2026,Pricing call,09/10/2026,29/09/2026,5,Pipeline
+90210629,Slate Studios new business,Slate Studios,Aoife,Contract sent,"58,300.00",GBP,25/12/2026,Reference call,12/10/2026,29/09/2026,4,Pipeline
+90210666,Ember Print new business,Ember Print,Priya,Discovery,"23,800.00",EUR,14/11/2026,Pricing call,08/10/2026,02/10/2026,4,Best case
+90210703,Quarry Tools new business,Quarry Tools,Aoife,Proposal,"53,600.00",USD,29/10/2026,Demo with operations,14/10/2026,01/10/2026,5,Commit
+90210740,Quarry Foods new business,Quarry Foods,Aoife,Evaluation,"84,800.00",EUR,22/10/2026,Pricing call,07/10/2026,04/10/2026,4,Pipeline
+90210777,Moor Studios new business,Moor Studios,Priya,Contract sent,"52,400.00",EUR,25/10/2026,Send draft agreement,14/10/2026,28/09/2026,4,Pipeline
+90210814,North Tools new business,North Tools,Priya,Proposal,"33,900.00",EUR,01/12/2026,Reference call,10/10/2026,02/10/2026,3,Best case
+90210851,Moor Supply new business,Moor Supply,Aoife,Closed lost,"56,800.00",EUR,28/10/2026,Reference call,07/10/2026,27/09/2026,5,Pipeline
+90210888,Ridge Energy new business,Ridge Energy,Aoife,Contract sent,"57,700.00",EUR,25/12/2026,Demo with operations,14/10/2026,05/10/2026,3,Pipeline
+90210925,Slate Freight new business,Slate Freight,Marek,Contract sent,"83,900.00",USD,04/12/2026,Security questions,10/10/2026,29/09/2026,5,Pipeline
+90210962,Juniper Logistics new business,Juniper Logistics,Marek,Proposal,"13,100.00",EUR,07/11/2026,Pricing call,07/10/2026,02/10/2026,3,Pipeline
+90210999,Grove Supply new business,Grove Supply,Aoife,Evaluation,"3,200.00",EUR,19/11/2026,Security questions,12/10/2026,03/10/2026,5,Pipeline
+90211036,Kestrel Supply new business,Kestrel Supply,Priya,Discovery,"89,200.00",EUR,18/12/2026,Reference call,11/10/2026,25/09/2026,3,Best case
+90211073,Quarry Supply new business,Quarry Supply,Priya,Contract sent,"86,400.00",EUR,20/12/2026,Reference call,09/10/2026,28/09/2026,3,Pipeline
+90211110,Grove Legal new business,Grove Legal,Priya,Evaluation,"25,800.00",EUR,27/11/2026,Send draft agreement,12/10/2026,21/08/2026,4,Commit
+90211147,Harbour Legal new business,Harbour Legal,Aoife,Discovery,"15,700.00",EUR,13/11/2026,Send draft agreement,08/10/2026,02/10/2026,5,Pipeline
+90211184,Orchard Supply new business,Orchard Supply,Marek,Evaluation,"22,500.00",EUR,21/10/2026,Demo with operations,08/10/2026,03/10/2026,4,Commit
+90211221,Juniper Tools new business,Juniper Tools,Priya,Proposal,"53,400.00",EUR,07/11/2026,Demo with operations,14/10/2026,05/10/2026,2,Pipeline
+90211258,Ember Energy new business,Ember Energy,Priya,Contract sent,"17,000.00",GBP,05/11/2026,Send draft agreement,08/10/2026,03/10/2026,3,Pipeline
+90211295,Harbour Foods new business,Harbour Foods,Priya,Discovery,"61,300.00",USD,21/10/2026,Send draft agreement,14/10/2026,05/10/2026,2,Best case
+90211332,Dune Studios new business,Dune Studios,Marek,Proposal,"46,000.00",EUR,09/11/2026,Reference call,12/10/2026,06/10/2026,2,Pipeline
+90211369,Ridge Legal new business,Ridge Legal,Marek,Proposal,"77,700.00",EUR,30/11/2026,Pricing call,10/10/2026,27/09/2026,3,Pipeline
+90211406,North Print new business,North Print,Aoife,Proposal,"14,600.00",EUR,04/12/2026,Reference call,10/10/2026,28/09/2026,4,Best case
+90211443,Orchard Clinics new business,Orchard Clinics,Aoife,Evaluation,"85,400.00",EUR,20/10/2026,Send draft agreement,12/10/2026,28/09/2026,4,Best case
+90211480,Inlet Studios new business,Inlet Studios,Marek,Evaluation,"75,900.00",GBP,06/11/2026,Demo with operations,12/10/2026,02/10/2026,5,Commit
+90211517,Kestrel Legal new business,Kestrel Legal,Marek,Evaluation,"25,700.00",EUR,17/11/2026,Security questions,12/10/2026,03/10/2026,5,Pipeline
+90211554,Birch Supply new business,Birch Supply,Marek,Contract sent,"67,700.00",EUR,10/11/2026,Demo with operations,13/10/2026,27/09/2026,2,Pipeline
+90211591,Grove Tools new business,Grove Tools,Priya,Evaluation,"28,200.00",GBP,09/12/2026,Pricing call,15/10/2026,16/09/2026,3,Best case
+90211628,Kestrel Foods new business,Kestrel Foods,Marek,Proposal,"30,200.00",EUR,26/11/2026,Reference call,15/10/2026,28/09/2026,5,Pipeline
+90211665,Larch Tools new business,Larch Tools,Priya,Discovery,"58,200.00",GBP,19/10/2026,Pricing call,09/10/2026,30/09/2026,5,Pipeline
+90211702,Juniper Clinics new business,Juniper Clinics,Priya,Discovery,"45,900.00",GBP,05/11/2026,Pricing call,11/10/2026,28/09/2026,5,Best case
+90211739,Fjord Logistics new business,Fjord Logistics,Marek,Contract sent,"69,000.00",EUR,17/11/2026,Reference call,11/10/2026,26/09/2026,4,Pipeline
+90211776,Slate Tools new business,Slate Tools,Aoife,Discovery,"70,800.00",EUR,03/11/2026,Pricing call,13/10/2026,06/10/2026,4,Best case
+90211850,Moor Energy new business,Moor Energy,Priya,Contract sent,"16,700.00",EUR,26/10/2026,Reference call,08/10/2026,06/10/2026,5,Best case
+90211887,Alder Legal new business,Alder Legal,Aoife,Proposal,"56,000.00",EUR,02/11/2026,Demo with operations,12/10/2026,29/09/2026,3,Best case
+90211924,Cedar Supply new business,Cedar Supply,Marek,Contract sent,"39,200.00",EUR,20/12/2026,Send draft agreement,11/10/2026,25/09/2026,3,Pipeline
+90211961,Pebble Legal new business,Pebble Legal,Priya,Proposal,"82,300.00",EUR,17/12/2026,Reference call,12/10/2026,02/10/2026,4,Pipeline
+90211998,Fjord Studios new business,Fjord Studios,Aoife,Evaluation,"27,400.00",GBP,17/12/2026,Send draft agreement,07/10/2026,10/08/2026,2,Pipeline
+90212035,Slate Print new business,Slate Print,Marek,Discovery,"65,800.00",EUR,18/10/2026,Demo with operations,10/10/2026,28/09/2026,4,Pipeline
+90212072,Tarn Freight new business,Tarn Freight,Priya,Evaluation,"58,300.00",GBP,13/11/2026,Security questions,14/10/2026,29/09/2026,4,Commit
+90212109,Ridge Foods new business,Ridge Foods,Marek,Evaluation,"87,800.00",EUR,23/10/2026,Demo with operations,14/10/2026,24/09/2026,3,Best case
+90212146,Kestrel Freight new business,Kestrel Freight,Marek,Contract sent,"84,900.00",EUR,02/11/2026,Security questions,09/10/2026,26/09/2026,4,Best case
+90212183,Ridge Logistics new business,Ridge Logistics,Priya,Evaluation,"45,700.00",EUR,30/11/2026,Reference call,08/10/2026,29/09/2026,4,Pipeline
+90212220,Grove Energy new business,Grove Energy,Marek,Evaluation,"85,400.00",EUR,12/12/2026,Security questions,07/10/2026,05/10/2026,4,Pipeline
+90212257,Slate Foods new business,Slate Foods,Priya,Discovery,"73,100.00",USD,23/10/2026,Pricing call,12/10/2026,02/10/2026,3,Commit
+90212294,Inlet Logistics new business,Inlet Logistics,Priya,Proposal,"39,500.00",EUR,29/10/2026,Security questions,14/10/2026,27/09/2026,4,Best case
+90212331,Grove Print new business,Grove Print,Marek,Contract sent,"37,000.00",EUR,11/11/2026,Pricing call,15/10/2026,03/10/2026,2,Best case
+90212368,Tarn Foods new business,Tarn Foods,Aoife,Proposal,"71,300.00",GBP,03/12/2026,Reference call,13/10/2026,24/09/2026,3,Best case
+90212405,Inlet Legal new business,Inlet Legal,Priya,Evaluation,"87,600.00",GBP,25/12/2026,Send draft agreement,09/10/2026,05/10/2026,5,Best case
+90212442,Dune Freight new business,Dune Freight,Aoife,Discovery,"57,700.00",GBP,03/11/2026,Reference call,11/10/2026,17/08/2026,5,Pipeline
+90212479,Larch Logistics new business,Larch Logistics,Marek,Discovery,"36,200.00",EUR,24/10/2026,Security questions,08/10/2026,01/10/2026,2,Pipeline
+90212516,North Energy new business,North Energy,Aoife,Discovery,"78,300.00",GBP,07/12/2026,Send draft agreement,10/10/2026,29/09/2026,4,Best case
+90212553,Dune Tools new business,Dune Tools,Marek,Proposal,"70,800.00",EUR,31/10/2026,Pricing call,14/10/2026,28/09/2026,2,Pipeline
+90212590,Fjord Energy new business,Fjord Energy,Priya,Proposal,"89,300.00",EUR,23/10/2026,Pricing call,08/10/2026,29/09/2026,2,Best case
+90212627,Inlet Print new business,Inlet Print,Aoife,Contract sent,"45,000.00",GBP,04/10/2026,Send draft agreement,09/10/2026,26/09/2026,5,Pipeline
+90212664,Birch Legal new business,Birch Legal,Marek,Contract sent,"56,100.00",EUR,05/10/2026,Security questions,07/10/2026,29/09/2026,4,Pipeline
+90212701,Alder Studios new business,Alder Studios,Aoife,Evaluation,"8,300.00",EUR,11/12/2026,Demo with operations,14/10/2026,24/09/2026,2,Best case
+90212738,Kestrel Tools new business,Kestrel Tools,Aoife,Proposal,"24,200.00",EUR,16/10/2026,Reference call,14/10/2026,27/09/2026,3,Commit
+90212775,Orchard Foods new business,Orchard Foods,Marek,Contract sent,"19,600.00",EUR,22/11/2026,Reference call,15/10/2026,29/09/2026,4,Best case
+90212812,Larch Energy new business,Larch Energy,Marek,Discovery,"51,400.00",GBP,11/11/2026,Pricing call,07/10/2026,03/10/2026,3,Best case
+90212849,Slate Clinics new business,Slate Clinics,Priya,Proposal,"82,600.00",USD,21/10/2026,Send draft agreement,07/10/2026,23/09/2026,5,Best case
+90212923,Alder Clinics new business,Alder Clinics,Priya,Evaluation,"67,200.00",EUR,17/11/2026,Reference call,15/10/2026,06/10/2026,3,Pipeline
+90212960,Dune Legal new business,Dune Legal,Aoife,Evaluation,"10,400.00",EUR,28/11/2026,Security questions,15/10/2026,05/10/2026,5,Best case
+90212997,Ridge Supply new business,Ridge Supply,Priya,Proposal,"3,900.00",EUR,07/11/2026,Pricing call,10/10/2026,26/09/2026,2,Best case
+90213034,Ridge Studios new business,Ridge Studios,Priya,Contract sent,"55,800.00",EUR,16/12/2026,Send draft agreement,11/10/2026,01/10/2026,4,Best case
+90213071,Tarn Studios new business,Tarn Studios,Marek,Contract sent,"70,300.00",EUR,22/10/2026,Security questions,08/10/2026,26/09/2026,3,Pipeline
+90213108,Quarry Legal new business,Quarry Legal,Priya,Contract sent,"78,400.00",GBP,07/10/2026,Pricing call,07/10/2026,23/09/2026,5,Best case
+90213145,Orchard Freight new business,Orchard Freight,Priya,Discovery,"48,900.00",EUR,15/10/2026,Send draft agreement,09/10/2026,02/10/2026,5,Best case
+90213182,Moor Tools new business,Moor Tools,Marek,Discovery,"28,200.00",USD,07/11/2026,Send draft agreement,13/10/2026,25/09/2026,2,Best case
+90213219,Birch Print new business,Birch Print,Marek,Contract sent,"76,100.00",EUR,25/11/2026,Pricing call,13/10/2026,05/10/2026,2,Pipeline
+90213256,Ember Supply new business,Ember Supply,Aoife,Evaluation,"20,400.00",GBP,07/11/2026,Pricing call,07/10/2026,23/09/2026,5,Pipeline
+90213293,Inlet Clinics new business,Inlet Clinics,Aoife,Evaluation,"14,700.00",EUR,20/10/2026,Pricing call,08/10/2026,01/10/2026,5,Commit
+90213330,Moor Clinics new business,Moor Clinics,Aoife,Contract sent,"51,400.00",GBP,25/11/2026,Pricing call,07/10/2026,25/09/2026,5,Best case
+90213367,Ridge Print new business,Ridge Print,Aoife,Discovery,"28,600.00",USD,25/11/2026,Send draft agreement,12/10/2026,02/10/2026,5,Pipeline
+90213404,Juniper Studios new business,Juniper Studios,Aoife,Evaluation,"82,700.00",EUR,20/11/2026,Demo with operations,09/10/2026,02/10/2026,4,Pipeline
+90213441,Orchard Print new business,Orchard Print,Priya,Evaluation,"60,700.00",EUR,08/11/2026,Reference call,10/10/2026,27/09/2026,2,Pipeline
+90213515,Slate Energy new business,Slate Energy,Aoife,Contract sent,"76,700.00",EUR,31/10/2026,Send draft agreement,15/10/2026,19/08/2026,2,Best case
+90213552,Orchard Legal new business,Orchard Legal,Priya,Proposal,"63,500.00",EUR,01/11/2026,Demo with operations,07/10/2026,02/10/2026,4,Pipeline
+90213589,Inlet Freight new business,Inlet Freight,Marek,Evaluation,"21,000.00",GBP,23/12/2026,Demo with operations,14/10/2026,06/10/2026,5,Pipeline
+90213626,Cedar Clinics new business,Cedar Clinics,Priya,Evaluation,"33,500.00",GBP,07/10/2026,Reference call,07/10/2026,04/10/2026,3,Best case
+90213663,Grove Clinics new business,Grove Clinics,Aoife,Contract sent,"14,100.00",EUR,25/12/2026,Pricing call,09/10/2026,01/10/2026,3,Best case
+90213700,Pebble Print new business,Pebble Print,Marek,Discovery,"67,700.00",EUR,18/10/2026,Send draft agreement,13/10/2026,29/09/2026,2,Best case
+90213737,North Supply new business,North Supply,Priya,Contract sent,"78,900.00",EUR,19/11/2026,Pricing call,14/10/2026,23/09/2026,5,Best case
+90213774,Larch Foods new business,Larch Foods,Aoife,Proposal,"55,700.00",EUR,19/12/2026,Pricing call,13/10/2026,23/08/2026,4,Pipeline
+90213811,Birch Clinics new business,Birch Clinics,Priya,Contract sent,"76,900.00",EUR,01/12/2026,Reference call,12/10/2026,24/09/2026,4,Pipeline
+90213848,Moor Print new business,Moor Print,Marek,Evaluation,"53,400.00",EUR,03/12/2026,Demo with operations,14/10/2026,25/09/2026,2,Pipeline
+90213885,Dune Logistics new business,Dune Logistics,Priya,Contract sent,"26,100.00",EUR,22/10/2026,Security questions,15/10/2026,30/09/2026,3,Pipeline
+90213922,Pebble Studios new business,Pebble Studios,Marek,Discovery,"9,300.00",GBP,26/10/2026,Reference call,09/10/2026,05/10/2026,5,Pipeline
+90213959,Ridge Clinics new business,Ridge Clinics,Priya,Proposal,"4,400.00",EUR,24/11/2026,Send draft agreement,08/10/2026,29/09/2026,5,Best case
+90213996,Juniper Freight new business,Juniper Freight,Priya,Evaluation,"6,600.00",EUR,22/11/2026,Demo with operations,14/10/2026,01/10/2026,4,Best case
+90214033,Fjord Clinics new business,Fjord Clinics,Marek,Evaluation,"22,700.00",EUR,22/10/2026,Demo with operations,10/10/2026,01/10/2026,4,Commit
+90214070,Ridge Tools new business,Ridge Tools,Priya,Evaluation,"56,500.00",EUR,13/11/2026,Send draft agreement,07/10/2026,26/09/2026,2,Best case
+90214107,Ember Clinics new business,Ember Clinics,Marek,Proposal,"45,000.00",GBP,27/10/2026,Security questions,14/10/2026,30/09/2026,2,Pipeline
+90214144,Dune Supply new business,Dune Supply,Marek,Evaluation,"74,700.00",EUR,08/11/2026,Security questions,09/10/2026,25/09/2026,3,Best case
+90214181,Birch Logistics new business,Birch Logistics,Marek,Discovery,"66,400.00",GBP,19/12/2026,Send draft agreement,11/10/2026,04/10/2026,3,Best case
+90214218,Ember Tools new business,Ember Tools,Priya,Discovery,"49,300.00",EUR,23/10/2026,Pricing call,15/10/2026,05/10/2026,2,Pipeline
+90214255,Dune Print new business,Dune Print,Marek,Proposal,"45,300.00",EUR,25/12/2026,Demo with operations,09/10/2026,02/10/2026,3,Pipeline
+90214292,Inlet Energy new business,Inlet Energy,Priya,Discovery,"21,000.00",EUR,02/11/2026,Demo with operations,14/10/2026,08/09/2026,5,Pipeline
+90214329,Juniper Supply new business,Juniper Supply,Marek,Discovery,"20,400.00",USD,22/10/2026,Reference call,12/10/2026,01/10/2026,5,Pipeline
+90214366,Cedar Studios new business,Cedar Studios,Priya,Evaluation,"62,800.00",EUR,04/11/2026,Demo with operations,13/10/2026,03/10/2026,5,Best case
+90214440,Harbour Clinics new business,Harbour Clinics,Priya,Discovery,"60,600.00",EUR,10/12/2026,Send draft agreement,12/10/2026,04/10/2026,2,Best case
+90214477,Quarry Studios new business,Quarry Studios,Priya,Contract sent,"76,000.00",GBP,16/11/2026,Demo with operations,08/10/2026,05/10/2026,3,Pipeline
+90214514,Moor Legal new business,Moor Legal,Aoife,Proposal,"45,500.00",GBP,19/10/2026,Security questions,15/10/2026,24/09/2026,4,Best case
+90214551,Pebble Energy new business,Pebble Energy,Priya,Evaluation,"40,700.00",EUR,15/11/2026,Send draft agreement,09/10/2026,29/09/2026,5,Pipeline
+90214588,Juniper Foods new business,Juniper Foods,Marek,Proposal,"73,500.00",EUR,10/11/2026,Demo with operations,09/10/2026,29/09/2026,3,Pipeline
+90214625,Quarry Print new business,Quarry Print,Priya,Discovery,"2,300.00",GBP,03/10/2026,Pricing call,15/10/2026,04/10/2026,2,Commit
+90214662,Grove Foods new business,Grove Foods,Marek,Contract sent,"9,800.00",EUR,18/10/2026,Reference call,10/10/2026,02/10/2026,4,Pipeline
+90214699,Birch Tools new business,Birch Tools,Aoife,Contract sent,"49,200.00",EUR,22/09/2026,Send draft agreement,12/10/2026,02/10/2026,4,Pipeline
+90214736,Fjord Tools new business,Fjord Tools,Marek,Discovery,"77,500.00",EUR,26/11/2026,Reference call,09/10/2026,29/09/2026,5,Pipeline
+90214773,Fjord Print new business,Fjord Print,Aoife,Evaluation,"44,800.00",EUR,05/11/2026,Send draft agreement,09/10/2026,24/09/2026,3,Best case
+90214847,Alder Print new business,Alder Print,Marek,Contract sent,"9,400.00",EUR,20/10/2026,Security questions,12/10/2026,02/10/2026,2,Pipeline
+90214884,North Legal new business,North Legal,Priya,Contract sent,"60,000.00",GBP,10/11/2026,Security questions,08/10/2026,01/10/2026,2,Pipeline
+90214921,Juniper Legal new business,Juniper Legal,Marek,Evaluation,"80,400.00",GBP,13/11/2026,Demo with operations,07/10/2026,01/10/2026,5,Best case
+90214958,Harbour Print new business,Harbour Print,Marek,Proposal,"28,200.00",EUR,19/12/2026,Demo with operations,11/10/2026,30/09/2026,3,Best case
+90214995,Slate Logistics new business,Slate Logistics,Aoife,Evaluation,"5,200.00",EUR,09/11/2026,Security questions,13/10/2026,30/09/2026,5,Pipeline
+90215032,Kestrel Clinics new business,Kestrel Clinics,Priya,Proposal,"34,100.00",EUR,10/12/2026,Pricing call,09/10/2026,03/10/2026,4,Best case
+90215069,Cedar Freight new business,Cedar Freight,Marek,Proposal,"25,100.00",EUR,27/10/2026,Security questions,12/10/2026,01/10/2026,3,Pipeline
+90215106,Birch Freight new business,Birch Freight,Aoife,Contract sent,"59,900.00",EUR,15/10/2026,Security questions,08/10/2026,23/09/2026,3,Best case
+90215143,Slate Supply new business,Slate Supply,Marek,Evaluation,"82,200.00",GBP,21/10/2026,Demo with operations,13/10/2026,05/10/2026,5,Best case

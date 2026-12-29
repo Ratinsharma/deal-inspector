@@ -26,9 +26,11 @@ for required in ("## Inspect:", "## Update a review", "## Review a pipeline", "#
     check(required in skill, f"Missing workflow: {required}")
 for banned in ("/skill deal-inspector", "13-16", "2-3x", "assume 3-8 weeks"):
     check(banned not in skill, f"Obsolete claim in core: {banned}")
+for name in ("inspect_pipeline.py", "check_sources.py"):
+    check((ROOT / "scripts" / name).exists() and f"scripts/{name}" in skill, f"SKILL.md and scripts/ must both have {name}")
 package = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))
 check(package["name"] == "deal-inspector", "Package name changed")
-check(package["version"] == "2.0.0", "Expected version 2.0.0")
+check(package["version"] == "3.0.0", "Expected version 3.0.0")
 check(not package.get("dependencies"), "This is a skill, not an application runtime")
 check("Copyright (c) 2026 Ratz0007" in (ROOT / "LICENSE").read_text(encoding="utf-8"), "Preserve the original licence notice")
 for file in ROOT.rglob("*.md"):

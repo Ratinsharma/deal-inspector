@@ -1,5 +1,18 @@
 # Changelog
 
+## 3.0.0 (2026-12-29)
+
+### Added
+
+- `scripts/inspect_pipeline.py` checks a CRM export and reconciles it with an earlier one.
+- `scripts/check_sources.py` flags any figure, date, quote or deal in a review that is not in its sources.
+- A fictional 140-deal pipeline with planted problems and a separate answer key.
+
+### Changed
+
+- Pipeline reviews from a file now use the script. Single-deal reviews work as before.
+- Maintenance scripts moved from `scripts/` to `tools/`.
+
 ## 2.0.0 — Unreleased draft (2026-10-14)
 
 This describes the v2 working change set, not a release announcement or a claim that validation gates have passed. Check published evaluation and compatibility results before relying on a supported-platform claim.

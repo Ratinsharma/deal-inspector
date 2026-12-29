@@ -17,6 +17,8 @@ jobs:
         with:
           python-version: '3.11'
       - name: Validate documentation and fixtures
-        run: python scripts/check_repo.py
+        run: python tools/check_repo.py
+      - name: Test the pipeline script against its answer keys
+        run: python tests/test_pipeline.py
       - name: Test installers in isolated directories
         run: python tests/test_installers.py

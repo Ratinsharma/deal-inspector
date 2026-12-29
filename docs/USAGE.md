@@ -54,7 +54,19 @@ Show what changed, whether it represents commercial progress, and the next actio
 
 The result should distinguish resolved blockers from increased activity and preserve unresolved contradictions. Ask for a copyable snapshot to continue later.
 
-### Review a pipeline
+### Review a pipeline from a CRM export
+
+Export your open and recently closed deals as CSV, and keep last week's file. Include ID, stage, amount, currency, close date, next step, next and last activity, and forecast category if you have them.
+
+```text
+Review my pipeline. It is 13 October 2026 and the period ends on 31 October.
+now.csv is today's export and last-week.csv is the earlier one.
+We call a deal quiet after 21 days.
+```
+
+The script runs on your computer and sends nothing anywhere. Claude reads its output, so the deals it lists do reach your AI provider.
+
+### Review a few pasted deals
 
 Provide separately labelled opportunities. State the period, seller constraints, and priorities if you want action prioritisation.
 
