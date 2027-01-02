@@ -58,12 +58,32 @@ python scripts/inspect_pipeline.py evals/pipeline/pipeline-2026-10-13.csv \
 
 [What was tested, and what was not](docs/EVALUATION.md). The script found every planted problem in 25 generated pipelines. In a small comparison, Claude without the Skill found the same changes, but reported a different GBP total each time it ran. With the Skill, the total was the same and reconciled to zero.
 
+Local re-run on 2027-01-02, Windows, Python 3.11.9. Counts are from that run. It does not score deals or predict a close.
+
+```bash
+python tools/check_repo.py
+```
+
+`PASS: skill packaging, metadata, twelve development cases, four worked examples, and relative links` (exit 0)
+
+```bash
+python tests/test_pipeline.py
+```
+
+`Ran 17 tests in 1.306s` then `OK` (exit 0)
+
+```bash
+python tests/test_installers.py
+```
+
+`Ran 28 tests in 93.743s` then `OK (skipped=2)` (exit 0). Both skips: `WinError 1314`, symlink privilege not held. Those tests stay in the file.
+
 ## Limits
 
 - It reads what the CRM says. A blank field may be poor record-keeping, not a bad deal.
 - It does not score deals or predict a close.
 - The scripts send nothing anywhere, but Claude reads their output. Remove customer details you are not allowed to share.
 
-More: [how to use it](docs/USAGE.md), [qualification reference](docs/MEDDPICC.md), [changes](CHANGELOG.md).
+More: [how to use it](docs/USAGE.md), [qualification reference](docs/MEDDPICC.md), [changes](CHANGELOG.md). Proposed GitHub description, not applied: [docs/GITHUB-LISTING.md](docs/GITHUB-LISTING.md).
 
 [MIT](LICENSE). Built with Claude by [Ratin Sharma](https://github.com/Ratinsharma).
