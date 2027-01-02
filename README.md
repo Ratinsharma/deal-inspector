@@ -2,6 +2,10 @@
 
 **A pipeline review that has to balance. This Claude Skill reconciles this week's CRM export with last week's, so no deal slips, shrinks or disappears without someone saying so.**
 
+[![Deal Inspector reviewing a €35,000 deal and finding an unfinished security review](docs/demo.png)](https://ratinsharma.github.io/deal-inspector/)
+
+**[Try the demo](https://ratinsharma.github.io/deal-inspector/)**: read three sample deal reviews, then change a deal and watch the pipeline still balance.
+
 Auditors do not accept a closing balance until it rolls forward from the opening one. Sales teams rarely ask that of a pipeline. This Skill does.
 
 ## What you get
@@ -58,25 +62,11 @@ python scripts/inspect_pipeline.py evals/pipeline/pipeline-2026-10-13.csv \
 
 [What was tested, and what was not](docs/EVALUATION.md). The script found every planted problem in 25 generated pipelines. In a small comparison, Claude without the Skill found the same changes, but reported a different GBP total each time it ran. With the Skill, the total was the same and reconciled to zero.
 
-Local re-run on 2027-01-02, Windows, Python 3.11.9. Counts are from that run. It does not score deals or predict a close.
-
 ```bash
 python tools/check_repo.py
-```
-
-`PASS: skill packaging, metadata, twelve development cases, four worked examples, and relative links` (exit 0)
-
-```bash
 python tests/test_pipeline.py
-```
-
-`Ran 17 tests in 1.306s` then `OK` (exit 0)
-
-```bash
 python tests/test_installers.py
 ```
-
-`Ran 28 tests in 93.743s` then `OK (skipped=2)` (exit 0). Both skips: `WinError 1314`, symlink privilege not held. Those tests stay in the file.
 
 ## Limits
 
@@ -84,6 +74,6 @@ python tests/test_installers.py
 - It does not score deals or predict a close.
 - The scripts send nothing anywhere, but Claude reads their output. Remove customer details you are not allowed to share.
 
-More: [how to use it](docs/USAGE.md), [qualification reference](docs/MEDDPICC.md), [changes](CHANGELOG.md). Proposed GitHub description, not applied: [docs/GITHUB-LISTING.md](docs/GITHUB-LISTING.md).
+More: [how to use it](docs/USAGE.md), [qualification reference](docs/MEDDPICC.md), [changes](CHANGELOG.md).
 
 [MIT](LICENSE). Built with Claude by [Ratin Sharma](https://github.com/Ratinsharma).

@@ -1,78 +1,45 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Deal Inspector — fictional worked examples</title>
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Deal Inspector: what the evidence really supports</title>
+<meta name="description" content="Three worked deal reviews and a pipeline reconciliation you can change yourself.">
+<meta property="og:title" content="Deal Inspector: what the evidence really supports">
+<meta property="og:description" content="Three worked deal reviews and a pipeline reconciliation you can change yourself.">
+<meta name="theme-color" content="#08090c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2308090c'/%3E%3Cg fill='%23a8c8ff'%3E%3Ccircle cx='10' cy='16' r='2.4'/%3E%3Ccircle cx='16' cy='21' r='2.4'/%3E%3Ccircle cx='22' cy='11' r='2.4'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="kit.css">
+<link rel="stylesheet" href="page.css">
 </head>
 <body>
-  <main class="wrap">
-    <header class="banner">
-      <p class="eyebrow">Deal Inspector</p>
-      <h1>A pipeline review that has to balance</h1>
-      <p class="one-line">Deal Inspector reconciles this week’s CRM export with last week’s. These deals are fictional. It cannot score a deal or predict a close.</p>
-      <ul class="links">
-        <li><a href="https://github.com/Ratinsharma/deal-inspector">Repository</a></li>
-        <li><a href="https://claude.ai/artifact/6j6SDJ9r4msJbLLicwhDzA">Claude artifact</a></li>
-      </ul>
-    </header>
-
-    <div class="switch" role="tablist" aria-label="Fictional deal notes">
-      <button type="button" role="tab" data-example="0" aria-selected="true" aria-controls="deal-panels">Simple purchase</button>
-      <button type="button" role="tab" data-example="1" aria-selected="false" aria-controls="deal-panels">Enthusiasm without evidence</button>
-      <button type="button" role="tab" data-example="2" aria-selected="false" aria-controls="deal-panels">Approval dependency</button>
-    </div>
-
-    <div class="split" id="deal-panels">
-      <section class="sheet" id="note" aria-labelledby="note-title">
-        <p class="kicker">Sample data · fictional note</p>
-        <h2 id="note-title">A simple founder purchase</h2>
-        <p class="file" id="note-file">examples/smb-owner-purchase.md</p>
-        <p class="blurb" id="note-blurb">Fictional worked example. Names, figures and events are invented for testing; this is not a customer success story.</p>
-        <pre id="note-body">Inspect this deal. Review date: 2026-10-13. Fictional case.
-CRM: Elm Consulting / Scheduling subscription, €9,000 ACV, Proposal, rep Ava; owner Liam.
-Product brief: imports CSV calendars, email reminders and a self-service setup guide are supported.
-Owner email 2026-10-12: 'I own the firm and can approve this €9,000 annual subscription without another sign-off. The trial imported our calendars correctly. We spend six hours a week manually reminding clients. I want reminders live before November. Send the standard annual agreement; I can sign it on Friday after checking the renewal clause.'
-Call note 2026-10-12: Liam and assistant Maya will configure reminders; Maya confirmed she has two hours available next week. Liam prefers this to their spreadsheet. CRM close date 2026-10-16. No company forecast-category definitions supplied.</pre>
-      </section>
-      <section class="sheet" id="result" aria-label="Recorded result">
-        <p class="kicker">Recorded result · not a new judgment</p>
-        <div id="result-body">
-          <p><strong>Recommendation: Advance. Product fit: Supported.</strong> Elm Consulting has tested calendar imports successfully, needs supported reminders, and has a credible approval and implementation path. Liam's renewal-clause check is the remaining purchase condition, not an established blocker.</p>
-          <p><strong>Evidence and main blocker</strong></p>
-          <ul>
-            <li><strong>Recorded CRM:</strong> Scheduling subscription; €9,000 ACV; Proposal; rep Ava; owner Liam; close 2026-10-16. Review date: 2026-10-13.</li>
-            <li><strong>Direct buyer email, 2026-10-12:</strong> Liam explicitly owns the firm and can approve this subscription without another sign-off. He requested the standard annual agreement and offered to sign on Friday after reviewing the renewal clause. This supports authority and purchase intent.</li>
-            <li><strong>Product brief and buyer email:</strong> CSV imports and reminders are supported; Liam reports successful trial imports and six hours of manual reminders weekly. Six hours is the reported workload, not established recoverable time or payroll savings.</li>
-            <li><strong>Seller call summary, 2026-10-12:</strong> Liam and Maya will configure reminders; Maya confirmed two hours next week. That supports implementation capacity, although the material does not establish the setup effort required. Liam prefers the tool to their spreadsheet.</li>
-          </ul>
-          <p><strong>Next action:</strong> Suggested owner Ava, today: send the requested standard agreement and supported setup guide. Proposed wording: “Here is the annual agreement. Does the renewal clause work for you, and are you still comfortable signing on 16 October? Will the planned setup time get reminders live before November?”</p>
-          <p><strong>Progress signal:</strong> Liam accepts the renewal terms and confirms signing; Liam or Maya confirms a feasible setup plan. If the clause needs changes, identify the exact concern and the approved resolution before reconfirming timing.</p>
-          <p><strong>Forecast note:</strong> Risk-only readout because category definitions are absent. The recorded 16 October close is supported by Liam's dated signing statement, conditional on the clause check. Do not assign a forecast category from this material.</p>
-        </div>
-      </section>
-    </div>
-
-    <section class="ledger" aria-labelledby="ledger-title">
-      <p class="sample-chip">Sample data</p>
-      <h2 id="ledger-title">Pipeline roll-forward</h2>
-      <p class="note">Fictional exports, 6 October and 13 October 2026. The page adds each currency on its own. EUR, GBP and USD are never added together. Figures are computed here from the CSVs, then checked against the 2027-01-02 run of <code>scripts/inspect_pipeline.py</code>.</p>
-      <div class="opens" id="open-totals"></div>
-      <div class="table-wrap">
-        <table>
-          <caption class="note">Opening to closing, one column per currency. Difference must be 0.00.</caption>
-          <thead id="roll-head"></thead>
-          <tbody id="roll-body"></tbody>
-        </table>
-      </div>
-      <p id="reconcile-stamp" class="stamp"></p>
-      <p class="command">python scripts/inspect_pipeline.py evals/pipeline/pipeline-2026-10-13.csv --previous evals/pipeline/pipeline-2026-10-06.csv --as-of 2026-10-13 --period-end 2026-10-31 --stale-days 21
-Saved stdout: evals/pipeline/inspect-pipeline-2027-01-02.txt</p>
-    </section>
-  </main>
-  <script src="examples-data.js"></script>
-  <script src="pipeline-data.js"></script>
-  <script src="pipeline.js"></script>
+<nav class="wrap top" aria-label="Site">
+<a href="https://claude.ai/artifact/6j6SDJ9r4msJbLLicwhDzA"><span aria-hidden="true">←&nbsp;</span>Back to Ratin's profile</a>
+<a href="https://github.com/Ratinsharma/deal-inspector">See the code</a>
+</nav>
+<main class="wrap">
+<header class="hero">
+<p class="name">Deal Inspector <span class="tag">Sample data</span></p>
+<h1>Is this deal real?</h1>
+<p class="lead">It reads the notes, separates proof from hope, and says what to do next. Pick a deal.</p>
+</header>
+<div class="tabs" role="tablist" aria-label="Sample deals" id="tabs"></div>
+<div class="case" id="case" role="tabpanel" tabindex="-1">
+<section class="panel pad" aria-labelledby="notes-h"><h2 id="notes-h" class="sub">What the seller had</h2><ul id="notes"></ul></section>
+<section class="panel verdict" aria-labelledby="call"><div class="state" id="state"><p class="small" id="fit"></p><p class="big" id="call"></p><p id="why"></p></div><div class="pad"><h3>Do this next</h3><p class="soft" id="next"></p><div id="say"></div><details class="raw"><summary>Read the full review</summary><div id="full"></div></details></div></section>
+</div>
+<section class="sec" aria-labelledby="flow-h">
+<h2 id="flow-h">Where did the pipeline go?</h2>
+<p class="say">It compares two weekly CRM exports and accounts for every cent. Change one deal and watch it still balance.</p>
+<div class="row cur" id="cur" role="group" aria-label="Currency"></div>
+<div class="flow">
+<div class="panel pad"><div id="chart" role="img"></div></div>
+<div class="panel pad side"><p class="small dim" id="deal-name"></p><p class="money num" id="deal-amt"></p><div class="row"><button class="btn" id="less" type="button"></button><button class="btn" id="more" type="button"></button></div><button class="btn" id="undo" type="button">Undo changes</button><div class="bal"><p class="ok"><b id="diff"></b></p><p class="small soft" id="diff-note"></p></div></div>
+</div>
+</section>
+<footer class="foot"><p>The three reviews are saved results, and the companies are invented. The pipeline figures are calculated live in your browser. It does not score deals or predict a close.</p><details class="raw"><summary>Show the raw output</summary><pre id="raw"></pre></details></footer>
+</main>
+<script src="examples-data.js"></script><script src="pipeline-data.js"></script><script src="pipeline.js"></script><script src="app.js"></script>
 </body>
 </html>
