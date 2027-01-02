@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Deal Inspector: what the evidence really supports</title>
+<meta name="description" content="Three worked deal reviews and a pipeline reconciliation you can change yourself.">
+<meta property="og:title" content="Deal Inspector: what the evidence really supports">
+<meta property="og:description" content="Three worked deal reviews and a pipeline reconciliation you can change yourself.">
+<meta name="theme-color" content="#08090c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2308090c'/%3E%3Cg fill='%23a8c8ff'%3E%3Ccircle cx='10' cy='16' r='2.4'/%3E%3Ccircle cx='16' cy='21' r='2.4'/%3E%3Ccircle cx='22' cy='11' r='2.4'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="kit.css">
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<nav class="wrap top" aria-label="Site">
+<a href="https://claude.ai/artifact/6j6SDJ9r4msJbLLicwhDzA"><span aria-hidden="true">←&nbsp;</span>Back to Ratin's profile</a>
+<a href="https://github.com/Ratinsharma/deal-inspector">See the code</a>
+</nav>
+<main class="wrap">
+<header class="hero">
+<p class="name">Deal Inspector <span class="tag">Sample data</span></p>
+<h1>Is this deal real?</h1>
+<p class="lead">It reads the notes, separates proof from hope, and says what to do next. Pick a deal.</p>
+</header>
+<div class="tabs" role="tablist" aria-label="Sample deals" id="tabs"></div>
+<div class="case" id="case" role="tabpanel" tabindex="-1">
+<section class="panel pad" aria-labelledby="notes-h"><h2 id="notes-h" class="sub">What the seller had</h2><ul id="notes"></ul></section>
+<section class="panel verdict" aria-labelledby="call"><div class="state" id="state"><p class="small" id="fit"></p><p class="big" id="call"></p><p id="why"></p></div><div class="pad"><h3>Do this next</h3><p class="soft" id="next"></p><div id="say"></div><details class="raw"><summary>Read the full review</summary><div id="full"></div></details></div></section>
+</div>
+<section class="sec" aria-labelledby="flow-h">
+<h2 id="flow-h">Where did the pipeline go?</h2>
+<p class="say">It compares two weekly CRM exports and accounts for every cent. Change one deal and watch it still balance.</p>
+<div class="row cur" id="cur" role="group" aria-label="Currency"></div>
+<div class="flow">
+<div class="panel pad"><div id="chart" role="img"></div></div>
+<div class="panel pad side"><p class="small dim" id="deal-name"></p><p class="money num" id="deal-amt"></p><div class="row"><button class="btn" id="less" type="button"></button><button class="btn" id="more" type="button"></button></div><button class="btn" id="undo" type="button">Undo changes</button><div class="bal"><p class="ok"><b id="diff"></b></p><p class="small soft" id="diff-note"></p></div></div>
+</div>
+</section>
+<footer class="foot"><p>The three reviews are saved results, and the companies are invented. The pipeline figures are calculated live in your browser. It does not score deals or predict a close.</p><details class="raw"><summary>Show the raw output</summary><pre id="raw"></pre></details></footer>
+</main>
+<script src="examples-data.js"></script><script src="pipeline-data.js"></script><script src="pipeline.js"></script><script src="app.js"></script>
+</body>
+</html>

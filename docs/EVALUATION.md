@@ -1,5 +1,29 @@
 # Evaluation and verification
 
+## Version 3, December 2026: the pipeline script
+
+**The script.** `python tests/test_pipeline.py` builds 25 fictional pipelines with planted problems of 17 kinds and compares the script with an answer key that is written as each problem is planted, without using the script. All planted problems were found, none of those kinds were reported by mistake, open totals matched, and every roll-forward reconciled to zero.
+
+**Claude with and without the Skill.** Claude Sonnet reviewed the same 140-deal pipeline in separate sessions, twice each way, with the same files, tools and request. One person designed the test and read the results, so treat it as a check, not proof.
+
+| | With the Skill | Without it |
+|---|---|---|
+| Named every deal that was won, lost, gone, new, reopened or pushed out of the period | 2 of 2 | 2 of 2 |
+| Noticed the deal listed twice with two amounts | 2 of 2 | 2 of 2 |
+| Same open total in both runs | Yes: GBP 1,513,000, with the disputed deal left out and named | No: GBP 1,571,400, then GBP 1,564,400 |
+| Roll-forward that reconciles to zero | 2 of 2 | 0 of 2 |
+| Listed every overdue, quiet and unscheduled deal in the review itself | 0 of 2; the review picks a few and the script's output has the rest | 2 of 2 |
+
+A second test used eight deals whose dates could all be read two ways. Without the Skill, both runs led with one total and put the other in a note. With it, both runs led with what is overdue on either reading and said the total was not settled.
+
+**Reading:** Claude without the Skill is a good analyst. The Skill makes the result repeatable and easy to trace. It does not make Claude find much more. Two checks, bulk date changes and activity booked after the close date, were added because a run without the Skill spotted them.
+
+**Not tested:** real pipelines, forecast accuracy, other AI models, and exports above a few hundred deals.
+
+The rest of this page describes version 2 and does not verify version 3.
+
+## Version 2, October 2026
+
 Deal Inspector v2 is a reviewable prototype. This document records the checks performed on 13–14 October 2026, what they show, and what remains unverified. All evaluation companies, people, amounts and events are fictional.
 
 ## Recorded review results
@@ -38,7 +62,7 @@ The run used Codex subagents with the same inherited session model and no explic
 
 ## Repository and installer checks
 
-`python scripts/check_repo.py` checks frontmatter, package metadata, core size, required workflows, examples, original licence attribution and relative documentation links. It is a structural check, not a model-quality test.
+`python tools/check_repo.py` checks frontmatter, package metadata, core size, required workflows, examples, original licence attribution and relative documentation links. It is a structural check, not a model-quality test.
 
 `python tests/test_installers.py` exercises installation and removal using disposable directories and frozen copies of the payload. It covers custom paths with spaces, reinstall protection, modified files, malformed ownership markers, unrelated files, explicit legacy cleanup and linked-path handling. Platform permissions can cause individual symlink tests to skip; inspect the reported result rather than treating a skip as a pass.
 
@@ -62,6 +86,6 @@ A useful next validation is a small consenting pilot with three to five SMB sell
 
 ## Reproducing and extending the tests
 
-Use a new evaluation workspace. `scripts/prepare_evals.py` exports generation-only prompts. Generate each variant in a fresh context, keep check definitions and other outputs out of generation, then use `scripts/build_review.py` to make blinded grading packets. Record the actual model and settings when your tool exposes them.
+Use a new evaluation workspace. `tools/prepare_evals.py` exports generation-only prompts. Generate each variant in a fresh context, keep check definitions and other outputs out of generation, then use `tools/build_review.py` to make blinded grading packets. Record the actual model and settings when your tool exposes them.
 
-`scripts/export_results.py` exports already recorded reports and grading from the sibling `deal-inspector-workspace` directory. It never generates responses, and refuses to export if the recorded core/input hashes no longer match. `scripts/build_examples.py` builds worked examples from those recorded reports. Keep changed-skill results separate from this baseline; do not present old passes as verification of a new version.
+`tools/export_results.py` exports already recorded reports and grading from the sibling `deal-inspector-workspace` directory. It never generates responses, and refuses to export if the recorded core/input hashes no longer match. `tools/build_examples.py` builds worked examples from those recorded reports. Keep changed-skill results separate from this baseline; do not present old passes as verification of a new version.

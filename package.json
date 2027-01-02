@@ -1,7 +1,7 @@
 {
   "name": "deal-inspector",
-  "version": "2.0.0",
-  "description": "An AI-assisted SMB deal-review skill for grounded qualification, practical next actions, and review updates.",
+  "version": "3.0.0",
+  "description": "A Claude Skill for B2B deal and pipeline reviews. Scripts reconcile the CRM export; Claude judges the deals.",
   "keywords": [
     "skill",
     "deal-inspector",

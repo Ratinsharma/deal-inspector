@@ -1,0 +1,154 @@
+# Pipeline checks as of 2026-10-13
+
+> 123 of 131 last activity dates moved by exactly 7 days since the earlier export. That looks like a sync or a bulk edit, so do not read those dates as real activity.
+> 122 of 122 next activity dates moved by exactly 7 days since the earlier export. That looks like a sync or a bulk edit, so do not read those dates as real activity.
+
+Not checked, because the export has no such column: nothing.
+
+## EUR
+- Open: 88 deals, 4325100.00
+- Due by 2026-10-31: 24 deals, 1123900.00
+- Close date already passed: 2 deals, 105300.00
+- Largest: 90212590 Fjord Energy, 89300.00, 2.1% of open EUR
+- Best case: 37 deals, 1814500.00; due in the period: 7 deals, 390700.00
+- Commit: 5 deals, 109900.00; due in the period: 4 deals, 84100.00
+- Pipeline: 46 deals, 2400700.00; due in the period: 13 deals, 649100.00
+
+## GBP
+- Open: 32 deals, 1513000.00
+- Due by 2026-10-31: 4 deals, 138500.00
+- Close date already passed: 5 deals, 179500.00
+- Largest: 90212405 Inlet Legal, 87600.00, 5.8% of open GBP
+- Best case: 15 deals, 850000.00; due in the period: 2 deals, 71000.00
+- Commit: 4 deals, 156800.00; due in the period: 0 deals, 0
+- Pipeline: 13 deals, 506200.00; due in the period: 2 deals, 67500.00
+
+## USD
+- Open: 9 deals, 478800.00
+- Due by 2026-10-31: 5 deals, 291000.00
+- Close date already passed: 0 deals, 0
+- Largest: 90210925 Slate Freight, 83900.00, 17.5% of open USD
+- Best case: 4 deals, 219200.00; due in the period: 2 deals, 143900.00
+- Commit: 2 deals, 126700.00; due in the period: 2 deals, 126700.00
+- Pipeline: 3 deals, 132900.00; due in the period: 1 deals, 20400.00
+
+## Commit deals
+
+| Deal | Amount | Stage | Closes | Next step | Last activity |
+|---|---:|---|---|---|---|
+| 90210555 Dune Clinics | 20300.00 GBP | Discovery | 2026-09-09 | Security questions 2026-10-19 | 2026-10-05 |
+| 90214625 Quarry Print | 2300.00 GBP | Discovery | 2026-10-03 | Pricing call 2026-10-22 | 2026-10-11 |
+| 90212738 Kestrel Tools | 24200.00 EUR | Proposal | 2026-10-16 | Reference call 2026-10-21 | 2026-10-04 |
+| 90213293 Inlet Clinics | 14700.00 EUR | Evaluation | 2026-10-20 | Pricing call 2026-10-15 | 2026-10-08 |
+| 90211184 Orchard Supply | 22500.00 EUR | Evaluation | 2026-10-21 | Demo with operations 2026-10-15 | 2026-10-10 |
+| 90214033 Fjord Clinics | 22700.00 EUR | Evaluation | 2026-10-22 | Demo with operations 2026-10-17 | 2026-10-08 |
+| 90212257 Slate Foods | 73100.00 USD | Discovery | 2026-10-23 | Pricing call 2026-10-19 | 2026-10-09 |
+| 90210703 Quarry Tools | 53600.00 USD | Proposal | 2026-10-29 | Demo with operations 2026-10-21 | 2026-10-08 |
+| 90211480 Inlet Studios | 75900.00 GBP | Evaluation | 2026-11-06 | none | 2026-10-09 |
+| 90212072 Tarn Freight | 58300.00 GBP | Evaluation | 2026-11-13 | none | 2026-10-06 |
+| 90211110 Grove Legal | 25800.00 EUR | Evaluation | 2026-11-27 | Send draft agreement 2026-10-19 | 2026-08-21 |
+
+## Roll-forward
+
+| | EUR | GBP | USD |
+|---|---:|---:|---:|
+| opening | 4410100.00 | 1437600.00 | 477300.00 |
+| new | 153200.00 | 79400.00 | 0 |
+| reopened | 56800.00 | 0 | 0 |
+| won | -149400.00 | 0 | 0 |
+| lost | -119200.00 | 0 | 0 |
+| gone | -15900.00 | 0 | 0 |
+| amount changed | -10500.00 | -4000.00 | 1500.00 |
+| currency changed | 0 | 0 | 0 |
+| closing | 4325100.00 | 1513000.00 | 478800.00 |
+| difference | 0.00 | 0.00 | 0.00 |
+
+## Changes (46); 93 open deals did not change
+
+- pushed_out: 90210074 Harbour Energy, 5400.00 EUR: close date 2026-10-21 to 2026-11-21, 31 days later; it left the period
+- stage_changed: 90210111 Juniper Print, 48300.00 EUR: Evaluation to Proposal
+- won: 90210148 Moor Foods, 9900.00 EUR: was open in Contract sent
+- amount_changed: 90210222 Grove Freight, 47100.00 USD: 45600.00 to 47100.00
+- pushed_out: 90210296 Cedar Foods, 55000.00 EUR: close date 2026-11-05 to 2026-12-11, 36 days later
+- stage_changed: 90210333 Inlet Supply, 66900.00 EUR: Evaluation to Proposal
+- reopened: 90210851 Moor Supply, 56800.00 EUR: was lost in the earlier export
+- gone: 90210999 Grove Supply, 3200.00 EUR: in the earlier export, missing from this one; ask why before calling it lost
+- lost: 90211221 Juniper Tools, 53400.00 EUR: was open in Proposal
+- pushed_out: 90211258 Ember Energy, 17000.00 GBP: close date 2026-11-05 to 2026-12-26, 51 days later
+- amount_changed: 90211406 North Print, 10600.00 EUR: 14600.00 to 10600.00
+- pushed_out: 90211443 Orchard Clinics, 85400.00 EUR: close date 2026-10-20 to 2026-11-30, 41 days later; it left the period
+- next_step_removed: 90211480 Inlet Studios, 75900.00 GBP: had a next step in the earlier export, has none now
+- stage_changed: 90211517 Kestrel Legal, 25700.00 EUR: Evaluation to Proposal
+- next_step_removed: 90211554 Birch Supply, 67700.00 EUR: had a next step in the earlier export, has none now
+- next_step_removed: 90211628 Kestrel Foods, 30200.00 EUR: had a next step in the earlier export, has none now
+- pushed_out: 90211702 Juniper Clinics, 45900.00 GBP: close date 2026-11-05 to 2026-12-01, 26 days later
+- won: 90211739 Fjord Logistics, 69000.00 EUR: was open in Contract sent
+- amount_changed: 90211776 Slate Tools, 66800.00 EUR: 70800.00 to 66800.00
+- pushed_out: 90211850 Moor Energy, 16700.00 EUR: close date 2026-10-26 to 2026-12-20, 55 days later; it left the period
+- next_step_removed: 90211887 Alder Legal, 56000.00 EUR: had a next step in the earlier export, has none now
+- next_step_removed: 90212072 Tarn Freight, 58300.00 GBP: had a next step in the earlier export, has none now
+- stage_changed: 90212220 Grove Energy, 85400.00 EUR: Evaluation to Proposal
+- amount_changed: 90212331 Grove Print, 34500.00 EUR: 37000.00 to 34500.00
+- pushed_out: 90212590 Fjord Energy, 89300.00 EUR: close date 2026-10-23 to 2026-12-22, 60 days later; it left the period
+- gone: 90212701 Alder Studios, 8300.00 EUR: in the earlier export, missing from this one; ask why before calling it lost
+- next_step_removed: 90213145 Orchard Freight, 48900.00 EUR: had a next step in the earlier export, has none now
+- next_step_removed: 90213367 Ridge Print, 28600.00 USD: had a next step in the earlier export, has none now
+- stage_changed: 90213404 Juniper Studios, 82700.00 EUR: Evaluation to Proposal
+- won: 90213441 Orchard Print, 60700.00 EUR: was open in Evaluation
+- next_step_removed: 90213811 Birch Clinics, 76900.00 EUR: had a next step in the earlier export, has none now
+- gone: 90213959 Ridge Clinics, 4400.00 EUR: in the earlier export, missing from this one; ask why before calling it lost
+- pushed_out: 90214107 Ember Clinics, 45000.00 GBP: close date 2026-10-27 to 2026-12-20, 54 days later; it left the period
+- stage_changed: 90214144 Dune Supply, 74700.00 EUR: Evaluation to Proposal
+- amount_changed: 90214181 Birch Logistics, 62400.00 GBP: 66400.00 to 62400.00
+- lost: 90214440 Harbour Clinics, 60600.00 EUR: was open in Discovery
+- next_step_removed: 90214477 Quarry Studios, 76000.00 GBP: had a next step in the earlier export, has none now
+- won: 90214662 Grove Foods, 9800.00 EUR: was open in Contract sent
+- pushed_out: 90214773 Fjord Print, 44800.00 EUR: close date 2026-11-05 to 2026-12-03, 28 days later
+- lost: 90214995 Slate Logistics, 5200.00 EUR: was open in Evaluation
+- pushed_out: 90215143 Slate Supply, 82200.00 GBP: close date 2026-10-21 to 2026-11-25, 35 days later; it left the period
+- new: 90211813 Dune Foods, 9500.00 EUR: not in the earlier export
+- new: 90212886 Cedar Energy, 64000.00 EUR: not in the earlier export
+- new: 90213478 Fjord Freight, 50900.00 GBP: not in the earlier export
+- new: 90214403 Tarn Legal, 28500.00 GBP: not in the earlier export
+- new: 90214810 Alder Foods, 79700.00 EUR: not in the earlier export
+
+## Findings (38)
+
+- duplicate_conflict: 90213330 Moor Clinics, 51400.00 GBP (row 90): rows [90, 139] share this ID but differ in amount; left out of totals until someone picks the right row
+- duplicate_same: 90213663 Grove Clinics, 14100.00 EUR (row 99): rows [99, 140] are the same deal; counted once
+- quiet: 90210407 Harbour Supply, 87000.00 EUR (row 13): last activity 2026-08-06, 68 days ago
+- close_date_passed: 90210555 Dune Clinics, 20300.00 GBP (row 17): open, but the close date 2026-09-09 passed 34 days ago
+- commit_not_supported: 90210555 Dune Clinics, 20300.00 GBP (row 17): forecast as Commit, but: close_date_passed
+- quiet: 90211110 Grove Legal, 25800.00 EUR (row 31): last activity 2026-08-21, 53 days ago
+- commit_not_supported: 90211110 Grove Legal, 25800.00 EUR (row 31): forecast as Commit, but: quiet, closes after the period
+- no_next_step: 90211480 Inlet Studios, 75900.00 GBP (row 41): no next step and no future activity recorded
+- commit_not_supported: 90211480 Inlet Studios, 75900.00 GBP (row 41): forecast as Commit, but: no_next_step, closes after the period
+- no_next_step: 90211554 Birch Supply, 67700.00 EUR (row 43): no next step and no future activity recorded
+- quiet: 90211591 Grove Tools, 28200.00 GBP (row 44): last activity 2026-09-16, 27 days ago
+- no_next_step: 90211628 Kestrel Foods, 30200.00 EUR (row 45): no next step and no future activity recorded
+- no_next_step: 90211887 Alder Legal, 56000.00 EUR (row 52): no next step and no future activity recorded
+- quiet: 90211998 Fjord Studios, 27400.00 GBP (row 55): last activity 2026-08-10, 64 days ago
+- no_next_step: 90212072 Tarn Freight, 58300.00 GBP (row 57): no next step and no future activity recorded
+- commit_not_supported: 90212072 Tarn Freight, 58300.00 GBP (row 57): forecast as Commit, but: no_next_step, closes after the period
+- quiet: 90212442 Dune Freight, 57700.00 GBP (row 67): last activity 2026-08-17, 57 days ago
+- close_date_passed: 90212627 Inlet Print, 45000.00 GBP (row 72): open, but the close date 2026-10-04 passed 9 days ago
+- close_date_passed: 90212664 Birch Legal, 56100.00 EUR (row 73): open, but the close date 2026-10-05 passed 8 days ago
+- next_activity_after_close: 90212738 Kestrel Tools, 24200.00 EUR (row 74): next activity 2026-10-21 is after the close date 2026-10-16
+- close_date_passed: 90213108 Quarry Legal, 78400.00 GBP (row 84): open, but the close date 2026-10-07 passed 6 days ago
+- no_next_step: 90213145 Orchard Freight, 48900.00 EUR (row 85): no next step and no future activity recorded
+- no_next_step: 90213367 Ridge Print, 28600.00 USD (row 91): no next step and no future activity recorded
+- quiet: 90213515 Slate Energy, 76700.00 EUR (row 95): last activity 2026-08-19, 55 days ago
+- close_date_passed: 90213626 Cedar Clinics, 33500.00 GBP (row 98): open, but the close date 2026-10-07 passed 6 days ago
+- next_activity_after_close: 90213700 Pebble Print, 67700.00 EUR (row 100): next activity 2026-10-20 is after the close date 2026-10-18
+- quiet: 90213774 Larch Foods, 55700.00 EUR (row 102): last activity 2026-08-23, 51 days ago
+- no_next_step: 90213811 Birch Clinics, 76900.00 EUR (row 103): no next step and no future activity recorded
+- quiet: 90214292 Inlet Energy, 21000.00 EUR (row 115): last activity 2026-09-08, 35 days ago
+- no_next_step: 90214477 Quarry Studios, 76000.00 GBP (row 120): no next step and no future activity recorded
+- next_activity_after_close: 90214514 Moor Legal, 45500.00 GBP (row 121): next activity 2026-10-22 is after the close date 2026-10-19
+- close_date_passed: 90214625 Quarry Print, 2300.00 GBP (row 124): open, but the close date 2026-10-03 passed 10 days ago
+- commit_not_supported: 90214625 Quarry Print, 2300.00 GBP (row 124): forecast as Commit, but: close_date_passed
+- close_date_passed: 90214699 Birch Tools, 49200.00 EUR (row 126): open, but the close date 2026-09-22 passed 21 days ago
+- won_with_future_close_date: 90210148 Moor Foods, 9900.00 EUR (row 6): won, but dated 2026-12-06; it may report in the wrong period
+- won_with_future_close_date: 90211739 Fjord Logistics, 69000.00 EUR (row 48): won, but dated 2026-11-17; it may report in the wrong period
+- won_with_future_close_date: 90213441 Orchard Print, 60700.00 EUR (row 93): won, but dated 2026-11-08; it may report in the wrong period
+- won_with_future_close_date: 90214662 Grove Foods, 9800.00 EUR (row 125): won, but dated 2026-10-18; it may report in the wrong period

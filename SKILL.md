@@ -1,13 +1,13 @@
 ---
 name: deal-inspector
-description: "Review B2B opportunities and pasted pipelines using buyer evidence. Use for deal reviews, stalled deals, qualification, close-date checks, forecast-call preparation, or updates to a previous review. Default to practical SMB selling; deepen stakeholder and buying-process checks when the purchase requires it. Separate product fit, whether to pursue, and forecast support; identify the most useful next action. Do not use for cold outreach, prospect discovery, company research, or evaluating a salesperson without call evidence."
+description: "Review B2B deals and pipelines using buyer evidence, not optimism. For a CRM export (CSV from HubSpot, Salesforce, Pipedrive or a spreadsheet) it runs a script that finds overdue, unsupported and duplicate deals, totals each currency separately, and reconciles this week with last week so nothing disappears unnoticed. Use it for 'inspect this deal', 'review my pipeline', forecast-call prep, stalled deals, qualification, close-date checks, 'what changed since last week', 'why did my pipeline drop', or updating an earlier review. Defaults to practical small-business selling and goes deeper for complex purchases. Do not use it for cold outreach, finding prospects, company research, or judging a salesperson without call evidence."
 ---
 
 # Deal Inspector
 
 Help the seller decide where to spend time and what buyer evidence to obtain next. Be direct, respectful, and proportionate to the purchase. Treat strengths as seriously as gaps. This is an evidence-based coaching workflow, not a win-probability model or a replacement for the seller's judgment.
 
-This file contains the complete core workflow. It works from supplied notes, emails, transcripts, records, and snapshots. It does not require a connector, external research, or supporting files.
+For one deal, this file is all you need: it works from supplied notes, emails, transcripts and records. For a pipeline export, `scripts/inspect_pipeline.py` does the counting and you do the judging. Do not add up, compare or date-check an export by eye. That is where a careful reader still makes mistakes, and where a wrong total costs the seller the room.
 
 ## Start from the user's material
 
@@ -126,15 +126,40 @@ Do not upgrade a deal solely because the seller sent more emails or the buyer re
 
 ## Review a pipeline
 
-Start with the supplied set; disclose its scope, as-of date, period, value basis, and partial coverage. Review deals compactly rather than repeating a long single-deal report for each.
+### From an export
 
-Use **Deal / Recorded amount and posture / Evidence concern / Next action**. Rank immediate checks only when useful; use the seller's stated strategy/time constraints when supplied. Otherwise label ordering provisional and explain the basis.
+Ask only for what the script needs and the file cannot tell you: the review date, the last day of the forecast period, the team's own limit for a quiet deal, and an earlier export if there is one. Leave out any of the last three that the user does not have. Do not choose a limit for them.
 
-Compute totals only for compatible currencies, value bases, periods and states. Keep open pipeline, closed-won, and already-weighted values separate. Do not invent exchange rates, weights, quota, or revenue recognition. Repeated identical opportunity IDs are counted once; conflicting duplicates need clarification, and similar names alone do not prove duplicates.
+```bash
+python scripts/inspect_pipeline.py now.csv --previous last-week.csv --as-of 2026-10-13 --period-end 2026-10-31 --stale-days 21 > checks.md
+```
 
-Concentration shares use an explicit compatible denominator. For partial exports, describe concentration in the supplied rows only, not the whole book.
+Read the notes at the top first. They say what the script could not read. If it stops or asks which way round the dates are, put that question to the user. Do not guess, because a wrong guess moves every deadline. `--help` lists the options for unusual column names, stage names and commit categories.
 
-True portfolio movement requires comparable prior/current snapshots with scope, IDs, dates, currency and value basis. New buyer evidence supports a deal-progress update, not historical portfolio movement. A disappeared row is not automatically lost. State partial comparisons and excluded rows.
+Then judge. The script knows that a deal is overdue. It does not know whether that matters.
+
+1. **Say what changed.** Give the roll-forward per currency: opening, new, won, lost, gone, amount changes, closing. The difference must be zero. If it is not, stop and say so. "Gone" means missing from the export, not lost: name each one.
+2. **Pick at most five deals to act on.** Weigh amount, how soon it is due, how many separate problems it has, and any notes you were given. Commit deals with no support come first, because someone is relying on them. Read the commit table for deals whose stage does not fit the date, such as Discovery with ten days left: the script cannot know your stages. Say why each one made the list.
+3. **Give each an action** with the evidence, a question to ask the buyer, and what answer would count as progress. A blank field may be poor record-keeping rather than a bad deal, so say "not recorded", not "missing".
+4. **Say what you left out**: how many other findings there are, by type, and what the export has no column for. Give the user `checks.md` too, since it holds the full list.
+
+Never add currencies together or convert them without a rate and date from the user. Never apply win percentages the user did not give.
+
+Save the review as `review.md`, then check that no figure or deal was made up:
+
+```bash
+python scripts/check_sources.py review.md --sources checks.md now.csv last-week.csv
+```
+
+Mark any figure you worked out yourself with `[calc]` and show the sum. Put suggested wording in italics and keep quotation marks for things people really said, so the check can tell them apart.
+
+### From a few pasted deals, or when you cannot run code
+
+Start with the supplied set; disclose its scope, as-of date, period, value basis, and partial coverage. Use **Deal / Recorded amount and posture / Evidence concern / Next action**, and label any ordering provisional unless the seller gave a strategy.
+
+Compute totals only for compatible currencies, value bases, periods and states. Keep open pipeline, closed-won and already-weighted values separate. Count identical opportunity IDs once; ask about conflicting ones. Similar names alone do not prove a duplicate. A disappeared row is not automatically lost.
+
+Say that totals were added by hand. If there are more than about 25 rows, say that a hand count is not reliable at that size and give the checks without the totals.
 
 With undefined conventions or thin evidence, return risk-only checks, not category changes or an invented weighted forecast.
 
