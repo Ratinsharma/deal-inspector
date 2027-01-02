@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deal Inspector — fictional worked examples</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="banner">
+      <p class="eyebrow">Deal Inspector</p>
+      <h1>A pipeline review that has to balance</h1>
+      <p class="one-line">Deal Inspector reconciles this week’s CRM export with last week’s. These deals are fictional. It cannot score a deal or predict a close.</p>
+      <ul class="links">
+        <li><a href="https://github.com/Ratinsharma/deal-inspector">Repository</a></li>
+        <li><a href="https://claude.ai/artifact/6j6SDJ9r4msJbLLicwhDzA">Claude artifact</a></li>
+      </ul>
+    </header>
+
+    <div class="switch" role="tablist" aria-label="Fictional deal notes">
+      <button type="button" role="tab" data-example="0" aria-selected="true" aria-controls="deal-panels">Simple purchase</button>
+      <button type="button" role="tab" data-example="1" aria-selected="false" aria-controls="deal-panels">Enthusiasm without evidence</button>
+      <button type="button" role="tab" data-example="2" aria-selected="false" aria-controls="deal-panels">Approval dependency</button>
+    </div>
+
+    <div class="split" id="deal-panels">
+      <section class="sheet" id="note" aria-labelledby="note-title">
+        <p class="kicker">Sample data · fictional note</p>
+        <h2 id="note-title">A simple founder purchase</h2>
+        <p class="file" id="note-file">examples/smb-owner-purchase.md</p>
+        <p class="blurb" id="note-blurb">Fictional worked example. Names, figures and events are invented for testing; this is not a customer success story.</p>
+        <pre id="note-body">Inspect this deal. Review date: 2026-10-13. Fictional case.
+CRM: Elm Consulting / Scheduling subscription, €9,000 ACV, Proposal, rep Ava; owner Liam.
+Product brief: imports CSV calendars, email reminders and a self-service setup guide are supported.
+Owner email 2026-10-12: 'I own the firm and can approve this €9,000 annual subscription without another sign-off. The trial imported our calendars correctly. We spend six hours a week manually reminding clients. I want reminders live before November. Send the standard annual agreement; I can sign it on Friday after checking the renewal clause.'
+Call note 2026-10-12: Liam and assistant Maya will configure reminders; Maya confirmed she has two hours available next week. Liam prefers this to their spreadsheet. CRM close date 2026-10-16. No company forecast-category definitions supplied.</pre>
+      </section>
+      <section class="sheet" id="result" aria-label="Recorded result">
+        <p class="kicker">Recorded result · not a new judgment</p>
+        <div id="result-body">
+          <p><strong>Recommendation: Advance. Product fit: Supported.</strong> Elm Consulting has tested calendar imports successfully, needs supported reminders, and has a credible approval and implementation path. Liam's renewal-clause check is the remaining purchase condition, not an established blocker.</p>
+          <p><strong>Evidence and main blocker</strong></p>
+          <ul>
+            <li><strong>Recorded CRM:</strong> Scheduling subscription; €9,000 ACV; Proposal; rep Ava; owner Liam; close 2026-10-16. Review date: 2026-10-13.</li>
+            <li><strong>Direct buyer email, 2026-10-12:</strong> Liam explicitly owns the firm and can approve this subscription without another sign-off. He requested the standard annual agreement and offered to sign on Friday after reviewing the renewal clause. This supports authority and purchase intent.</li>
+            <li><strong>Product brief and buyer email:</strong> CSV imports and reminders are supported; Liam reports successful trial imports and six hours of manual reminders weekly. Six hours is the reported workload, not established recoverable time or payroll savings.</li>
+            <li><strong>Seller call summary, 2026-10-12:</strong> Liam and Maya will configure reminders; Maya confirmed two hours next week. That supports implementation capacity, although the material does not establish the setup effort required. Liam prefers the tool to their spreadsheet.</li>
+          </ul>
+          <p><strong>Next action:</strong> Suggested owner Ava, today: send the requested standard agreement and supported setup guide. Proposed wording: “Here is the annual agreement. Does the renewal clause work for you, and are you still comfortable signing on 16 October? Will the planned setup time get reminders live before November?”</p>
+          <p><strong>Progress signal:</strong> Liam accepts the renewal terms and confirms signing; Liam or Maya confirms a feasible setup plan. If the clause needs changes, identify the exact concern and the approved resolution before reconfirming timing.</p>
+          <p><strong>Forecast note:</strong> Risk-only readout because category definitions are absent. The recorded 16 October close is supported by Liam's dated signing statement, conditional on the clause check. Do not assign a forecast category from this material.</p>
+        </div>
+      </section>
+    </div>
+
+    <section class="ledger" aria-labelledby="ledger-title">
+      <p class="sample-chip">Sample data</p>
+      <h2 id="ledger-title">Pipeline roll-forward</h2>
+      <p class="note">Fictional exports, 6 October and 13 October 2026. The page adds each currency on its own. EUR, GBP and USD are never added together. Figures are computed here from the CSVs, then checked against the 2027-01-02 run of <code>scripts/inspect_pipeline.py</code>.</p>
+      <div class="opens" id="open-totals"></div>
+      <div class="table-wrap">
+        <table>
+          <caption class="note">Opening to closing, one column per currency. Difference must be 0.00.</caption>
+          <thead id="roll-head"></thead>
+          <tbody id="roll-body"></tbody>
+        </table>
+      </div>
+      <p id="reconcile-stamp" class="stamp"></p>
+      <p class="command">python scripts/inspect_pipeline.py evals/pipeline/pipeline-2026-10-13.csv --previous evals/pipeline/pipeline-2026-10-06.csv --as-of 2026-10-13 --period-end 2026-10-31 --stale-days 21
+Saved stdout: evals/pipeline/inspect-pipeline-2027-01-02.txt</p>
+    </section>
+  </main>
+  <script src="examples-data.js"></script>
+  <script src="pipeline-data.js"></script>
+  <script src="pipeline.js"></script>
+</body>
+</html>
